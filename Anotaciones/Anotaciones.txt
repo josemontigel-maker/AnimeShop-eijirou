@@ -1,0 +1,22 @@
+Que es navbar: una Navbar (o barra de navegación) 
+es el elemento de la interfaz de usuario que actúa 
+como el "mapa" o "menú principal" de un sitio web
+
+El atributo href: es una abreviatura de Hypertext Reference 
+(Referencia de Hipertexto). En términos simples, es el lugar 
+que le dice al código hacia dónde 
+debe ir el usuario cuando hace clic en un enlace.
+¿Cómo funciona?
+Se utiliza dentro de la etiqueta de enlace <a> (ancla)
+Su estructura básica es:
+<a href="url_de_destino">Texto del botón</a>
+
+La etiqueta <div> viene de la palabra division 
+(división) y es probablemente la pieza más usada 
+en la construcción de sitios web.
+
+En términos simples, imaginalo como una caja invisible. 
+Por sí sola no hace nada
+(no pone el texto en negrita ni 
+le da color), pero sirve para 
+agrupar otros elementos y poder organizarlos.

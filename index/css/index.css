@@ -1,0 +1,338 @@
+/* Configuraciones Globales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar Principal */
+.navbar-simple {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    background-color: #000A4B;
+    gap: 20px;
+}
+
+/* Logo */
+.logo img {
+    height: 50px;
+    width: auto;
+    cursor: pointer;
+}
+
+/* Buscador */
+.search-container {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+    max-width: 300px;
+    margin: 0 20px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    border-bottom: 2px solid #ff4500;
+    padding: 5px 0;
+    transition: border-bottom 0.3s;
+}
+
+.search-box:focus-within {
+    border-bottom: 3px solid #ff6a00;
+}
+
+.search-icon {
+    color: #ff4500; /* Le damos el color naranja para que resalte */
+    font-size: 16px;
+}
+
+.search-input {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding-left: 10px;
+    width: 100%;
+    outline: none;
+}
+
+/* Links de Navegación */
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-item {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-item:hover {
+    color: #ff4500;
+}
+
+/* Autenticación y Carrito */
+.nav-auth {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.cart-button {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    margin-right: 25px;
+    transition: transform 0.2s;
+}
+
+.cart-button:hover {
+    transform: scale(1.1); /* Efecto de crecimiento suave */
+}
+
+.cart-icon {
+    color: white; /* El icono ahora es texto, se cambia con 'color' */
+    font-size: 20px;
+}
+
+.cart-count {
+    background-color: #ff4500;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 50%;
+    padding: 2px 6px;
+    margin-left: -8px; /* Lo encimamos un poco al icono como en diseños reales */
+    margin-bottom: 12px; /* Lo subimos un poquito */
+}
+body {
+    /* 1. La URL de tu imagen */
+    background-image: url('/index/img/fondojav.jpg'); /* REEMPLAZÁ CON EL NOMBRE EXACTO DE TU ARCHIVO */
+    
+    /* 2. Hace que la imagen cubra toda la pantalla sin repetirse */
+    background-size: cover; 
+    
+    /* 3. Centra la imagen */
+    background-position: center; 
+    
+    /* 4. CLAVE: Hace que el fondo se quede quieto al hacer scroll (efecto Parallax) */
+    background-attachment: fixed; 
+    
+    /* 5. Asegura que no se repita como mosaico */
+    background-repeat: no-repeat;
+    
+    /* 6. Asegura que el texto que agregues después sea blanco para que se lea */
+    color: white; 
+}
+/* Para las tarjetas de productos y el menú lateral */
+.categorias-sidebar, .producto-card {
+    background-color: rgba(255, 255, 255, 0.7) !important; /* Blanco con 70% de opacidad */
+    backdrop-filter: blur(5px); /* Un leve desenfoque al fondo (efecto esmerilado) */
+    color: #333; /* Texto oscuro para que se lea sobre el blanco */
+}
+
+/* El contenedor de los productos */
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); /* Crea columnas automáticas */
+    gap: 25px;
+}
+
+/* Cada tarjeta de producto */
+.product-card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+    color: #333;
+}
+
+.product-card:hover {
+    transform: translateY(-10px); /* El producto "salta" un poquito al pasar el mouse */
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain; /* Para que la imagen no se deforme */
+    margin-bottom: 15px;
+}
+
+.product-card h4 {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    height: 40px; /* Para que todos los títulos ocupen el mismo espacio */
+}
+
+.price {
+    font-weight: bold;
+    color: #000A4B;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+/* Botón de Agregar al Carrito (Estilo Figma) */
+.btn-add {
+    background-color: #61c4f5; /* El celeste que tenés en tu diseño */
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background 0.3s;
+}
+
+.btn-add:hover {
+    background-color: #4da8d6;
+}
+/* Para las categorías del menú lateral */
+.sidebar li {
+    background-color: rgba(0, 0, 0, 0.7); /* Negro con 70% de opacidad */
+    color: white; /* Letras blancas para que contrasten */
+    padding: 10px 15px;
+    margin-bottom: 5px; /* Separa un poquito cada "bloque" de categoría */
+    border-radius: 5px; /* Bordes redondeados para que no sea tan duro */
+    transition: 0.3s;
+    display: block; /* Asegura que el fondo cubra todo el ancho disponible */
+}
+
+/* Efecto al pasar el mouse */
+.sidebar li:hover {
+    background-color: #00fff2; /* Se vuelve naranja al pasar el mouse */
+    color: white;
+    transform: translateX(5px); /* Se mueve un poquito a la derecha */
+}
+.main-content {
+    display: grid;
+    grid-template-columns: 280px 1fr; /* Podés ensanchar el menú aquí */
+    gap: 40px; /* Aumentá esto si querés más aire entre las categorías y los productos */
+    padding-top: 50px; /* Movelo más abajo de la Navbar si está muy pegado */
+}
+.sidebar li {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 1); /* Crea un borde negro alrededor de cada letra */
+    font-weight: bold;
+}
+.sidebar h3 {
+    background-color: rgba(0, 0, 0, 0.8); /* Negro casi opaco */
+    color: #fdfdfd; /* Usamos tu naranja para que resalte como un título de anime */
+    padding: 12px 15px;
+    border-radius: 5px;
+    border-left: 5px solid #09eeb5; /* Una barrita naranja al costado para estilo extra */
+    font-family: 'Poppins', sans-serif;
+    text-transform: uppercase; /* Todo en mayúsculas para que imponga más */
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    display: inline-block; /* Para que el fondo solo ocupe el ancho del texto */
+    width: 100%; /* O usá 100% si querés que ocupe todo el ancho del menú lateral */
+}
+.navbar-simple {
+    position: sticky; /* Se queda pegada arriba */
+    top: 0;
+    z-index: 1000; /* Asegura que pase por encima de las fotos de los productos */
+    /* El resto de tu código (display: flex, etc.) se queda igual */
+}
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    /* AGREGÁ ESTO: Evita que las tarjetas se estiren verticalmente */
+    align-items: start; 
+}
+
+.product-card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    
+    /* ASEGURATE DE ESTO: */
+    height: fit-content; /* La tarjeta "abraza" el contenido y se corta ahí */
+    display: block; /* Volvemos a block para que no herede comportamientos raros de flex */
+}
+
+.product-card img {
+    width: 100%;
+    height: 150px; /* Bajamos la altura un poco más */
+    object-fit: contain; /* Mantiene la proporción sin estirar */
+    background-color: #f9f9f9; /* Un gris muy tenue para ver si la imagen llena el hueco */
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+@media (max-width: 768px) {
+    /* 1. La Navbar: que los elementos respiren */
+    .navbar-simple {
+        flex-direction: column; 
+        padding: 15px;
+    }
+
+    /* 2. El Buscador: que ocupe todo el ancho */
+    .search-container {
+        width: 100%;
+        max-width: none;
+        margin: 10px 0;
+    }
+
+    /* 3. El Catálogo: esto es clave */
+    .main-content {
+        display: flex; /* Cambiamos grid por flex para apilar el menú arriba */
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .catalog-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 productos por fila, tamaño legible */
+        gap: 15px;
+    }
+
+    /* 4. Las letras: un toque más grandes para el dedo */
+    .nav-item, .btn-add {
+        font-size: 18px; 
+        padding: 12px;
+    }
+    .navbar-simple {
+        width: 100%;       /* Ocupa todo el ancho de la pantalla */
+        box-sizing: border-box; /* Asegura que el padding no la estire de más */
+        
+        /* Esto también ayuda a que los botones se estiren */
+        display: flex;
+        flex-direction: column;
+        align-items: stretch; /* Esto hace que los elementos internos busquen llenar el ancho */
+        padding: 20px;
+    }
+
+    /* Opcional: Centrar los botones para que se vean más ordenados en el bloque azul */
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center; 
+        width: 100%;
+}
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* Esto evita que la página "baile" hacia los costados */
+}
+/* Clase para resaltar el botón de la página actual */
+.nav-item.active {
+    color: #ff4500; /* El naranja que usamos siempre */
+    border-bottom: 2px solid #ff4500;
+    padding-bottom: 5px;
+}
+}
